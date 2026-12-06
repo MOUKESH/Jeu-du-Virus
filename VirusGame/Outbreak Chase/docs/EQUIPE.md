@@ -11,7 +11,7 @@
 
 | Rôle / Membre | Nom et Prénom | Compte GitHub | Contact |
 | :--- | :--- | :--- | :--- |
-| **Membre 1** | [Prénom NOM 1] | `@[pseudo1]` | [email ou identifiant] |
+| **Membre 1** | [MOUKEKA SOFO CALEB NATHAN] | `@MOUKESH` | moukekasofo@gmail.com |
 | **Membre 2** | YOUMBI NONO CLAKY BOVAN | `@BlackRaven237` | youmbincbovan@gmail.com |
 
 ---
@@ -35,12 +35,12 @@
 
 *Utilisées pour les mesures obligatoires : temps d'image moyen et pire cas, temps de chargement, mémoire occupée, latence réseau et volume envoyé par seconde.*
 
-### Machine 1 — [Prénom NOM 1]
-- **Système d'exploitation :** [ex. Ubuntu 24.04 LTS]
-- **Processeur (CPU) :** [Modèle]
-- **Carte graphique (GPU) :** [Modèle et pilote]
-- **Mémoire vive (RAM) :** [Capacité]
-- **Compilateur & moteur :** [ex. Clang, Jenga, NKCode, kit Nkentseu]
+### Machine 1 — [MOUKEKA SOFO CALEB NATHAN]
+- **Système d'exploitation :** Windows 11 Professionnel 64 bits
+- **Processeur (CPU) :** Intel® Core™ i7-8850H
+- **Carte graphique (GPU) :** NVIDIA Quadro P2000
+- **Mémoire vive (RAM) :** 32Go
+- **Compilateur & moteur :**Clang, Jenga, NKCode, kit Nkentseu, vscode
 - **Rôle dans les tests LAN :** Hôte de la partie et mesure des métriques côté hôte
 
 ### Machine 2 — [YOUMBI NONO CLAKY BOVAN]
