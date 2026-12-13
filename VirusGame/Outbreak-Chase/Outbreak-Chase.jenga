@@ -5,8 +5,9 @@
 
 from Jenga import *
 
-with project("Outbreak Chase"):
-    consoleapp()
+with project("Outbreak-Chase"):
+    usenkcanvasreseau()
+    windowedapp()
     language("C++")
     cppdialect("C++17")
     location(".")
