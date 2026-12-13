@@ -15,3 +15,6 @@ __pycache__/
 # Nkentseu Kits
 Kits/
 Kits/**
+
+# Logs
+logs/
