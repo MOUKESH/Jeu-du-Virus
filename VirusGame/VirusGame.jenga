@@ -25,5 +25,5 @@ with workspace("VirusGame"):
     #     files(["src/**.cpp"])
 
     # Project: Outbreak Chase (fichier .jenga separe, inclus)
-    with include("Outbreak Chase/Outbreak Chase.jenga"):
+    with include("Outbreak-Chase/Outbreak-Chase.jenga"):
         pass
