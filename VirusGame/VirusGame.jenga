@@ -10,6 +10,8 @@ with workspace("VirusGame"):
     configurations(['Debug', 'Release'])
     targetoses([TargetOS.WINDOWS, TargetOS.LINUX])
     targetarchs([TargetArch.X86_64, TargetArch.X86])
+
+    useconfig("kit/Canvas/Canvas.jenga")
     
     # Default toolchain (auto-detected)
     # usetoolchain("host-gcc")
