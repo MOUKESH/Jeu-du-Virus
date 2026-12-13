@@ -11,3 +11,7 @@ Build/
 # Python
 __pycache__/
 *.py[cod]
+
+# Nkentseu Kits
+Kits/
+Kits/**
