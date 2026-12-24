@@ -18,3 +18,6 @@ Kits/**
 
 # Logs
 logs/
+
+# Scripts
+run.sh
