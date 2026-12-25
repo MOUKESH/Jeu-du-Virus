@@ -21,6 +21,7 @@ namespace nkentseu {
             void CalculateFPS(float32 deltaTime);
             void DrawFPS(nkgui::NkGuiDrawList &dl);
             
+            nkgui::NkGuiFont m_font;
             float32 m_fpsElapsedTime = 0.0f;
             float32 m_fps = 0.0f;
             unsigned int m_frameCount = 0;

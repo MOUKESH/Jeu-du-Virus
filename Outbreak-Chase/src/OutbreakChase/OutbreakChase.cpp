@@ -13,8 +13,12 @@ namespace nkentseu {
     }
 
     bool OutbreakChase::OnGuiInit() {
-        // bool init = FontBody()->LoadFromFile("Outbreak-Chase/assets/fonts/Space_Mono/SpaceMono-Regular.ttf", 32);
-        // if(!init) return false;
+        m_font.texId = 0x4F424331u;
+        bool init = m_font.LoadFromFile("Outbreak-Chase/assets/fonts/Space_Mono/SpaceMono-Bold.ttf", 24);
+        
+        if(!init || !TeleverserPolice(m_font)) {
+            return false;
+        }
 
         return true;
     }
@@ -62,7 +66,7 @@ namespace nkentseu {
             30.f
         };
         const std::string fpsText = "FPS: " + std::to_string(static_cast<unsigned int>(m_fps + 0.5f));
-        Text(dl, FontSmall(), pos.x, pos.y, fpsText.c_str(), nkgui::NkColor::White);
+        Text(dl, &m_font, pos.x, pos.y, fpsText.c_str(), nkgui::NkColor::White);
     }
 
 }; // namespace nkensteu
