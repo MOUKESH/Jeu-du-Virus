@@ -27,7 +27,7 @@ with workspace("VirusGame"):
     #     files(["src/**.cpp"])
 
     # Kits
-    kitpaths("Kits")
+    kitpaths("VirusGame/Kits")
     loadkit("NKCanvasReseau")
     
     # Project: Outbreak Chase (fichier .jenga separe, inclus)
