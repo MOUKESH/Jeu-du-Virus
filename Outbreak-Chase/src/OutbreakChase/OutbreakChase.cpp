@@ -13,6 +13,8 @@ namespace nkentseu {
     }
 
     bool OutbreakChase::OnGuiInit() {
+        m_splash.PoserJeu("Outbreak Chase");
+
         m_font.texId = 0x4F424331u;
         bool init = m_font.LoadFromFile("Outbreak-Chase/assets/fonts/Space_Mono/SpaceMono-Bold.ttf", 24);
         
@@ -24,10 +26,26 @@ namespace nkentseu {
     }
 
     void OutbreakChase::OnDraw(nkgui::NkGuiDrawList &dl) {
+        const nkgui::NkRect ecran = {
+            0.f,
+            0.f,
+            static_cast<float32>(Layout().width),
+            static_cast<float32>(Layout().height)
+        };
+
+        if (!m_splash.Termine()) { 
+            m_splash.Dessiner(dl, FontTitle(), FontBody(), FontSmall(), ecran, LogoRihenTexId(), LogoCompletRihenTexId()); 
+            return; 
+        }
+
         DrawFPS(dl);
     }
 
     void OutbreakChase::OnTick(float32 deltaTime) {
+        if(m_splash.Avancer(deltaTime)) {
+            return;
+        }
+
         CalculateFPS(deltaTime);
     }
 
@@ -41,6 +59,11 @@ namespace nkentseu {
     }
 
     bool OutbreakChase::OnPointer(const NkPointer &pointer) {
+        if (!m_splash.Termine()) {
+            if (pointer.phase == NkPointerPhase::NK_POINTER_UP) 
+            m_splash.Sauter(); 
+            return true; 
+        }
         return false;
     }
 

@@ -1,6 +1,7 @@
 #pragma once
 
 #include "NKCanvas/App/NkCanvasGuiApp.h"
+#include "NKCanvas/App/NkCanvasSplash.h"
 #include "NKEvent/NkKeyboardEvent.h"
 
 namespace nkentseu {
@@ -22,6 +23,7 @@ namespace nkentseu {
             void DrawFPS(nkgui::NkGuiDrawList &dl);
             
             nkgui::NkGuiFont m_font;
+            renderer::NkCanvasSplash m_splash;
             float32 m_fpsElapsedTime = 0.0f;
             float32 m_fps = 0.0f;
             unsigned int m_frameCount = 0;
