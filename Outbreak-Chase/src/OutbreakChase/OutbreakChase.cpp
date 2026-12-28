@@ -1,5 +1,5 @@
 #include "OutbreakChase.h"
-
+#include "OutbreakChaseEcran.h"
 #include <cmath>
 #include <string>
 
@@ -38,7 +38,7 @@ namespace nkentseu {
             return; 
         }
 
-        DrawFPS(dl);
+        DrawFPS(dl, &m_font, Layout(), m_fps);
     }
 
     void OutbreakChase::OnTick(float32 deltaTime) {
@@ -81,15 +81,6 @@ namespace nkentseu {
             m_fpsElapsedTime = 0.0f;
             m_frameCount = 0;
         }
-    }
-
-    void OutbreakChase::DrawFPS(nkgui::NkGuiDrawList &dl) {
-        const nkgui::NkVec2 pos = {
-            static_cast<float32>(Config().width) - 100.f,
-            30.f
-        };
-        const std::string fpsText = "FPS: " + std::to_string(static_cast<unsigned int>(m_fps + 0.5f));
-        Text(dl, &m_font, pos.x, pos.y, fpsText.c_str(), nkgui::NkColor::White);
     }
 
 }; // namespace nkensteu
