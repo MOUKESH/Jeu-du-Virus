@@ -4,8 +4,8 @@
 .vscode/
 pyrightconfig.json
 
-# Artefacts de build et caches Jenga
-Build/
+# Artefacts de build et caches Jenga (casse independante de l'OS)
+**/[Bb][Uu][Ii][Ll][Dd]/
 .jenga/
 
 # Python
@@ -16,8 +16,10 @@ __pycache__/
 Kits/
 Kits/**
 
-# Logs
+# Logs (dossier et fichiers, quel que soit leur emplacement)
 logs/
+*.log
+*.log.*
 
 # Scripts
 run.sh
