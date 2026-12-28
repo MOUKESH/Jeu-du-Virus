@@ -20,7 +20,6 @@ namespace nkentseu {
         
         private:
             void CalculateFPS(float32 deltaTime);
-            void DrawFPS(nkgui::NkGuiDrawList &dl);
             
             nkgui::NkGuiFont m_font;
             renderer::NkCanvasSplash m_splash;
