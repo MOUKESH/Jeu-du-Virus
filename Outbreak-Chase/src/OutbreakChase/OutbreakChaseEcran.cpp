@@ -4,7 +4,15 @@
 
 namespace nkentseu {
 
-    void DrawFPS(nkgui::NkGuiDrawList &dl, NkGuiFont* font, const renderer::NkLayoutInfo& info, float32 fps) {
+    void DrawBackground(nkgui::NkGuiDrawList &dl, const renderer::NkLayoutInfo &info) {
+        dl.AddRectFilled(nkgui::NkRect{ 
+            0.f, 0.f, 
+            static_cast<float32>(info.width), 
+            static_cast<float32>(info.height) }, 
+            nkgui::NkColor::Turquoise);
+    }
+
+    void DrawFPS(nkgui::NkGuiDrawList &dl, NkGuiFont *font, const renderer::NkLayoutInfo &info, float32 fps) {
         const nkgui::NkVec2 pos = {
             static_cast<float32>(info.width) - 100.f,
             30.f

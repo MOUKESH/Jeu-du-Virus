@@ -12,8 +12,8 @@ namespace nkentseu {
     using nkgui::NkGuiFont;
 
 
-    void DrawBackground(NkGuiDrawList &dl);
-    void DrawMenu(NkGuiDrawList &dl);
-    void DrawFPS(NkGuiDrawList &dl, NkGuiFont* font, const renderer::NkLayoutInfo& info, float32 fps);
+    void DrawBackground(NkGuiDrawList &dl, const renderer::NkLayoutInfo &info);
+    void DrawMenu(NkGuiDrawList &dl, const renderer::NkLayoutInfo &info);
+    void DrawFPS(NkGuiDrawList &dl, NkGuiFont *font, const renderer::NkLayoutInfo &info, float32 fps);
 
 } // namespace nkentseu
