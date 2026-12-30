@@ -13,7 +13,7 @@ namespace nkentseu {
 
 
     void DrawBackground(NkGuiDrawList &dl, const renderer::NkLayoutInfo &info);
-    void DrawMenu(NkGuiDrawList &dl, const renderer::NkLayoutInfo &info);
+    void DrawMenu(NkGuiDrawList &dl, NkGuiFont *font, const renderer::NkLayoutInfo &info);
     void DrawFPS(NkGuiDrawList &dl, NkGuiFont *font, const renderer::NkLayoutInfo &info, float32 fps);
 
 } // namespace nkentseu
