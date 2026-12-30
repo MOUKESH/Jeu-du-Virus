@@ -38,6 +38,8 @@ namespace nkentseu {
             return; 
         }
 
+        DrawBackground(dl, Layout());
+        DrawMenu(dl, &m_font, Layout());
         DrawFPS(dl, &m_font, Layout(), m_fps);
     }
 
